@@ -44,6 +44,7 @@ function rgbCode(r, g, b){
     return `38;2;${r};${g};${b}`;
 }
 
+/** @param {string} text  */
 export function rgbText(text, r, g, b){
     return formatCode(text, rgbCode(r, g, b));
 }
@@ -75,8 +76,8 @@ export function formats(text, ...formats){
     }).filter(v=>v).join("") + text + reset_esc;
 }
 
-export function addFormats(codes){
-    Object.assign(codes, codes);
+export function addFormats(newCodes){
+    Object.assign(codes, newCodes);
 }
 
 /** 
