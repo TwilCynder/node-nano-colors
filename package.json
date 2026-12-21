@@ -1,0 +1,25 @@
+{
+  "name": "@twilcynder/nano-colors",
+  "version": "1.0.0",
+  "description": "A *very* minimal package for outputting colored and otherwise formatted text to a terminal. It has less features than any other similar packages, and also much less bloat",
+  "keywords": [
+    "terminal",
+    "colors",
+    "formatting"
+  ],
+  "homepage": "https://github.com/TwilCynder/node-nano-colors#readme",
+  "bugs": {
+    "url": "https://github.com/TwilCynder/node-nano-colors/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TwilCynder/node-nano-colors.git"
+  },
+  "license": "ISC",
+  "author": "TwilCynder",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
